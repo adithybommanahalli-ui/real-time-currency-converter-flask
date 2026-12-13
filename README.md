@@ -37,8 +37,8 @@ A multilingual web application built with **Flask** that converts currencies in 
 
 1. **Clone the repository**
    ```bash
-   git clone <repo-url>
-   cd <repo-folder>
+   git clone https://github.com/adithybommanahalli-ui/real-time-currency-converter-flask.git
+   cd real-time-currency-converter-flask
    ```
 
 2. **Create a virtual environment (optional but recommended)**
@@ -54,10 +54,7 @@ A multilingual web application built with **Flask** that converts currencies in 
 
 4. **Add your API key**
 
-   Get a free API key from [ExchangeRate-API](https://www.exchangerate-api.com/) and replace the `API_KEY` value in `Real_Time_Currency_Converter.py`:
-   ```python
-   API_KEY = "your_api_key_here"
-   ```
+   The [Flask application](Real_Time_Currency_Converter.py) reads the `API_KEY` constant for ExchangeRate-API requests. Use your own key in a local copy and keep it out of commits. For a deployment, change the application to read the key from the environment before publishing the build.
 
 5. **Run the app**
    ```bash
@@ -65,6 +62,10 @@ A multilingual web application built with **Flask** that converts currencies in 
    ```
 
    The app will be available at `http://127.0.0.1:5000/`
+
+### Check the converter
+
+Choose a language, convert an amount and download the history. The `/download` route returns `history.csv` for the current session. If the session has no conversions, it redirects to the converter.
 
 ## 🚀 Deployment
 
@@ -94,4 +95,8 @@ This project is part of a **Project-Based Learning (PBL)** initiative by a stude
 
 This project is for educational purposes as part of academic coursework.
 
-Aditya Basavaraj, CSE DEPARTMENT, GM UNIVERSITY, DAVANGERE
+CSE Department, GM University, Davangere
+
+## Author
+
+Aditya Basavaraj
