@@ -2,6 +2,12 @@
 
 A multilingual web application built with **Flask** that converts currencies in real time using the [ExchangeRate-API](https://www.exchangerate-api.com/), supporting 30+ currencies and 11 languages.
 
+## Illustrated walkthrough
+
+[![Convert a sample amount and export its history](docs/walkthrough.gif)](https://raw.githubusercontent.com/adithybommanahalli-ui/real-time-currency-converter-flask/master/docs/walkthrough.mp4)
+
+[Download the 12-second video with sound (MP4)](https://raw.githubusercontent.com/adithybommanahalli-ui/real-time-currency-converter-flask/master/docs/walkthrough.mp4)
+
 ## ✨ Features
 
 - 🌐 **Multilingual UI** — English, Hindi, Kannada, Spanish, French, German, Chinese, Arabic, Japanese, Russian, and Portuguese
